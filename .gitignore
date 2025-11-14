@@ -1,0 +1,16 @@
+# VS Code ayarları
+.vscode/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# EN ÖNEMLİSİ: Şifreleri içeren ayar dosyası
+# Kendi dosyanın adı neyse onu yaz (config.php, db.php, .env vb.)
+config.php
+db.php
+.env
+
+# PHP hata logları
+error_log
+php_errors.log
